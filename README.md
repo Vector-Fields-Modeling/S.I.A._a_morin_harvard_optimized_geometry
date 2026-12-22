@@ -44,7 +44,8 @@ This volume and its associated technical supplements are officially registered i
 
 In strict compliance with global Open Science paradigms, the preliminary research manuscripts, source datasets, and executable computational models linked to this monograph are permanently archived and indexed for scholarly review across international scientific repositories, including **Zenodo (CERN)** and the **ResearchGate Scientific Network**.
 
-* **Zenodo (CERN):** *https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hidalgo%20Fern%C3%A1ndez%2C%20Javier%22&l=list&p=1&s=10&sort=bestmatch*
+* **Zenodo (CERN):**
+*https://doi.org/10.5281/zenodo.25535411*
 
 * **ResearchGate:**
 *https://www.researchgate.net/profile/Javier-Hidalgo-Fernandez-2*
