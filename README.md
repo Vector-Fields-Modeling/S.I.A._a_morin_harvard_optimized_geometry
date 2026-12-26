@@ -6,7 +6,7 @@ This component implements the algorithmic definition and computational modeling 
 
 The script renders a comprehensive layout composed of two analytical views:
 * **Real Electrode Geometry (1:1:1 Scale):** An interactive 3D surface mesh tracking the exact coordinate envelope \((X, Y, Z)\) defined by the variational bounds, anchoring its focus at the focal point \(P\).
-* **Field Concentration and Spherical Deviation:** A 2D contour mapping plane \((Z=0)\) evaluating the normalized logarithmic electric field strength \(\ln(E)\). It evaluates boundary layer effects, cross-sectional constraints (\(0.85d\) horizontal / \(1.06d\) vertical), and superimposes a dashed geometric reference sphere to map edge optimization.
+* **Field Concentration and Spherical Deviation:** A 2D contour mapping plane \((Z=0)\) evaluating the normalized logarithmic electric field strength $\(\ln(E)\)$. It evaluates boundary layer effects, cross-sectional constraints ($\(0.85d\) horizontal / \(1.06d\) vertical$), and superimposes a dashed geometric reference sphere to map edge optimization.
 
 
 ## 🛠️ Technical Details & Specifications
